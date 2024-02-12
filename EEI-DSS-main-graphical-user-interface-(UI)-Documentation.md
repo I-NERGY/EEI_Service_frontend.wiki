@@ -67,3 +67,7 @@ As mentioned above, this front-end application is fully integrated with **I-NERG
 This front-end application is properly configured to support two languages: **English** and **Latvian**. On the header of the application, there is a dropdown menu that allows the user to change the language of the whole page. The application, then, "remembers" the user's choice and retains this language until it is changed again. In the following figure, a comparison of the [**"Virtual EPC & Innovation Measures page"**](#virtual-epc--innovation-measures-page), in **English** and **Latvian**, is displayed:
 
 ![Bilingual Support](https://github.com/I-NERGY/EEI_Service_frontend/assets/42711392/65ccbba3-b169-4a05-a737-560c177fbbe1)
+
+## Deployment Instructions
+
+For instructions regarding the deployment of the **EEI DSS** UI, please refer to the [README.md](https://github.com/I-NERGY/EEI_Service_frontend) file.
